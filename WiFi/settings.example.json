@@ -1,0 +1,8 @@
+{
+  "SENDER_EMAIL": "",
+  "SENDER_AUTH_CODE": "",
+  "RECEIVER_EMAIL": "",
+  "EMAIL_SUBJECT": "WiFi IPv4 update",
+  "SMTP_SERVER": "smtp.163.com",
+  "SMTP_PORT": 465
+}

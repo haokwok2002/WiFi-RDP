@@ -1,0 +1,46 @@
+# 本机测速记录、运行日志和备份
+/CHANGELOG.local.md
+logs/
+*.log
+*.log.*
+*.bak
+*.old
+*~
+
+# Windows 导出的 WLAN 配置、远程桌面连接和含绝对路径的启动器
+/WiFi/*.xml
+/WiFi/ZJUWLAN-Secure.bat
+/RDP/RDP.bat
+*.[rR][dD][pP]
+
+# 本地配置、环境变量和私钥
+*.local.json
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Clash 本地订阅和生成的配置
+/Clash/profiles/
+/Clash/*.yaml
+/Clash/*.yml
+/Clash/*.json
+/Clash/.deps/
+
+# Python 字节码可能包含源码中的常量和本机路径
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# 编辑器和系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

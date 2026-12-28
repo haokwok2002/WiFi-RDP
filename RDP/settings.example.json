@@ -1,0 +1,11 @@
+{
+  "POP3_SERVER": "pop.163.com",
+  "POP3_PORT": 995,
+  "EMAIL_ACCOUNT": "",
+  "PASSWORD": "",
+  "SENDER_EMAIL": "",
+  "TARGET_SUBJECT": "WiFi IPv4 update",
+  "LOCAL_USERNAME": "",
+  "LOCAL_PASSWORD": "",
+  "port": "3389"
+}
